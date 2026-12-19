@@ -1,0 +1,70 @@
+body{
+    background-color: darkgrey;
+}
+.extra {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    height: 80px;
+    border: 2px solid;
+    border-radius: 15px;
+    background-color: #FFFDD0;
+    gap: 100px;
+}
+
+.extra nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+
+.first {
+    padding: 6px 20px;
+    background-color: #ddd;
+    color: black;
+    text-decoration: none;
+    border: 1px solid #777;
+    border-radius: 3px;
+}
+
+.second {
+    padding: 6px 20px;
+    background-color: #ddd;
+    color: black;
+    text-decoration: none;
+    border: 1px solid #777;
+    border-radius: 3px;
+}
+#wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+#wrapper .num{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid black;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 8px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
